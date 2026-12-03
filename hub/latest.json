@@ -1,0 +1,9 @@
+{
+  "hubVersion": 2,
+  "file": "hub_nrf_v2.zip",
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hub_nrf_v2.zip",
+  "sha256": "770c3f68c72b1b11ee3e6db5df912ff227e845dee78de8204df0a6691bd179aa",
+  "size": 138750,
+  "notes": "Adds support for updating the receiver over Bluetooth",
+  "releasedAt": "2026-12-03T17:02:32Z"
+}
