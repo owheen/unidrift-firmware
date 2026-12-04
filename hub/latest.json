@@ -1,9 +1,9 @@
 {
-  "hubVersion": 2,
-  "file": "hub_nrf_v2.zip",
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hub_nrf_v2.zip",
-  "sha256": "770c3f68c72b1b11ee3e6db5df912ff227e845dee78de8204df0a6691bd179aa",
-  "size": 138750,
-  "notes": "Adds support for updating the receiver over Bluetooth",
-  "releasedAt": "2026-12-03T17:02:32Z"
+  "hubVersion": 3,
+  "file": "hub_nrf_v3.zip",
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hub_nrf_v3.zip",
+  "sha256": "4799b4eaaef3b7fb65a4732207d8246fdfb609e54d151a301c503ea335567723",
+  "size": 139550,
+  "notes": "Add support for sensor OTA updates",
+  "releasedAt": "2026-12-04T12:19:55Z"
 }
