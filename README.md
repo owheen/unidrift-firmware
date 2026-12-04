@@ -9,23 +9,25 @@ Don't edit these files by hand. They're created by `final_code/release_firmware.
 
 ## Versions
 
-The app, hub and sensor always share one version number. App version N (`APP_PROTOCOL_VERSION`) installs hub and sensor firmware version N, by reading `v<N>.json`. It never installs any other version, so older apps never see firmware they don't support.
+Firmware versions are `<version>.<build>`, e.g. `3.1`.
+
+- **version** is shared by the app, hub and sensor. App version N only installs firmware version N, so older apps never see firmware they don't support.
+- **build** is a firmware-only fix within a version. App version N offers a newer build to devices on an older build of version N, with no app release needed.
 
 ## Layout
 
 ```
 hub/
-  v3.json                 details of hub firmware v3 (read by app version 3)
-  hub_nrf_v3.zip          one zip per version, never changed once published
+  v3.json                 the newest build of hub firmware version 3 (read by app version 3)
+  hub_nrf_v3.1.zip        one zip per build, never changed once published
+  hub_nrf_v3.2.zip
   v4.json
-  hub_nrf_v4.zip
+  hub_nrf_v4.1.zip
   ...
-  latest.json             copy of the newest v<N>.json, for people to look at
 sensor/
   v3.json
-  motion_sensor_v3.zip
+  motion_sensor_v3.1.zip
   ...
-  latest.json
 ```
 
 App version N reads:
@@ -35,12 +37,12 @@ https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/v<N>.json
 https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/v<N>.json
 ```
 
-## v<N>.json / latest.json
+## v<N>.json
 
 | Field | Meaning |
 |---|---|
-| `hubVersion` / `sensorVersion` | Firmware version (`HUB_PROTOCOL_VERSION` in hub_nrf.ino / `SENSOR_PROTOCOL_VERSION` in motion_sensor.ino). The app offers the update if the device's version is lower. |
-| `file` | Zip file name, in the same folder. |
+| `version` | Firmware version N. |
+| `build` | Newest build of version N. The app offers it to devices on an older version or build. |
 | `url` | Direct download link for the zip. |
 | `sha256` | SHA-256 of the zip. The app checks this after downloading and refuses to install a file that doesn't match. |
 | `size` | Zip size in bytes. |
