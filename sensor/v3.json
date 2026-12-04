@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "build": 1,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/motion_sensor_v3.1.zip",
-  "sha256": "aa099a84e6b59549effcf234b9b668b887d16b37b5a9c62ce41932cc95f1d528",
+  "build": 2,
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/motion_sensor_v3.2.zip",
+  "sha256": "c3f41d37a0feac753e378948d59fc5b846b6f4adf2d8933948264dfd7f43e916",
   "size": 134162,
-  "notes": "Adds build numbers",
-  "releasedAt": "2026-12-04T17:09:24Z"
+  "notes": "Bumping build numbers",
+  "releasedAt": "2026-12-04T17:19:11Z"
 }
