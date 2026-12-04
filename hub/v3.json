@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "build": 1,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hub_nrf_v3.1.zip",
-  "sha256": "838724e05eac4275cdf0ee817bc669d4ac0a0df77c2d2c0c8782bc097bb7828c",
+  "build": 2,
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hub_nrf_v3.2.zip",
+  "sha256": "96811cd2922c9362e6668b0c67cd925f6ee5c5bfcc2b0c1fef672076d339718f",
   "size": 141542,
-  "notes": "Adds build numbers",
-  "releasedAt": "2026-12-04T17:08:51Z"
+  "notes": "Bumping build numbers",
+  "releasedAt": "2026-12-04T17:18:38Z"
 }
