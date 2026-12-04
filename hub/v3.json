@@ -1,0 +1,9 @@
+{
+  "hubVersion": 3,
+  "file": "hub_nrf_v3.zip",
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hub_nrf_v3.zip",
+  "sha256": "4799b4eaaef3b7fb65a4732207d8246fdfb609e54d151a301c503ea335567723",
+  "size": 139550,
+  "notes": "Add support for sensor OTA updates",
+  "releasedAt": "2026-12-04T12:19:55Z"
+}
