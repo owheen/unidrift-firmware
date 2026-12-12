@@ -1,10 +1,10 @@
 {
   "version": 3,
-  "build": 5,
+  "build": 6,
   "hardware": 1,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v3.5.zip",
-  "sha256": "78dcd945450d99aff029b3c916919d34e173f7d80dfca59092c356c6029e65dd",
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v3.6.zip",
+  "sha256": "afc75c0d8d9038e706c99b69387077c040157ceccad535e216be7502e092097f",
   "size": 142142,
-  "notes": "Battery level now shows as soon as the motion sensor connects",
-  "releasedAt": "2026-12-12T16:15:50Z"
+  "notes": "fixed small step counting bug",
+  "releasedAt": "2026-12-12T20:28:23Z"
 }
