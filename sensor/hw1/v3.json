@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "build": 4,
+  "hardware": 1,
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v3.4.zip",
+  "sha256": "6c652889d8142cf2f24d806e75552706c4fe11daa7c2eac3da6cdb92a92c9189",
+  "size": 134770,
+  "notes": "adding hardware version tracking",
+  "releasedAt": "2026-12-12T15:36:12Z"
+}
