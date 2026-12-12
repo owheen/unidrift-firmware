@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "build": 2,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/motion_sensor_v3.2.zip",
-  "sha256": "c3f41d37a0feac753e378948d59fc5b846b6f4adf2d8933948264dfd7f43e916",
-  "size": 134162,
-  "notes": "Bumping build numbers",
-  "releasedAt": "2026-12-04T17:19:11Z"
+  "build": 3,
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/motion_sensor_v3.3.zip",
+  "sha256": "b8289e658b567c87755a0c29b78e4fbbed5346987d0446309a445895984d0ba5",
+  "size": 134738,
+  "notes": "adding gaming platform setting (PlayStation touchpad handling)",
+  "releasedAt": "2026-12-12T00:07:49Z"
 }
