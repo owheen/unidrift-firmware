@@ -1,10 +1,10 @@
 {
   "version": 3,
-  "build": 5,
+  "build": 6,
   "hardware": 1,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v3.5.zip",
-  "sha256": "ec5489ad54911b7d6386b40fe04fec98953be5971b434663aa2c8a119adb81df",
-  "size": 134897,
-  "notes": "Battery level now shows as soon as the motion sensor connects",
-  "releasedAt": "2026-12-12T16:15:01Z"
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v3.6.zip",
+  "sha256": "020d24fd90640b190c4c8c7176c93ce3811f7024c05661039a44cea40a72616a",
+  "size": 134946,
+  "notes": "fixed small step counting bug",
+  "releasedAt": "2026-12-12T20:27:44Z"
 }
