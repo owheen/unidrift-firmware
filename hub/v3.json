@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "build": 3,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hub_nrf_v3.3.zip",
-  "sha256": "594253bdfe5ec212a206429fd1499ae860c6a3453205fc9a5420f02fe0a0a093",
-  "size": 141958,
-  "notes": "adding gaming platform setting (PlayStation touchpad handling)",
-  "releasedAt": "2026-12-12T00:06:45Z"
-}
