@@ -1,10 +1,10 @@
 {
   "version": 3,
-  "build": 3,
+  "build": 4,
   "hardware": 1,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v3.3.zip",
-  "sha256": "ff9d68c67686b01726d2d2e4b11e75e594abf81c199ffb009f1486ff16dec3fc",
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v3.4.zip",
+  "sha256": "0feabdbe4f9e3e9779836943381e5bfb0aae57e72a917a61257ff60e2236e323",
   "size": 142046,
   "notes": "adding hardware version tracking",
-  "releasedAt": "2026-12-12T15:37:15Z"
+  "releasedAt": "2026-12-12T15:37:47Z"
 }
