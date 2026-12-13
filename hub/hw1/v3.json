@@ -1,10 +1,10 @@
 {
   "version": 3,
-  "build": 7,
+  "build": 8,
   "hardware": 1,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v3.7.zip",
-  "sha256": "d1de38939d95b3bc62052e28a3f94b4df37f06322b4f37296391b3ef5a74bbdb",
-  "size": 142149,
-  "notes": "Pairs with one USB receiver instead of the first one found",
-  "releasedAt": "2026-12-13T20:04:35Z"
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v3.8.zip",
+  "sha256": "dcd015838ed334b78d559fdc7cabda49cf915c6fb8fe9e4b73d96207cbda1292",
+  "size": 142253,
+  "notes": "USB receiver shows as Unidrift USB Receiver on computers",
+  "releasedAt": "2026-12-13T23:19:06Z"
 }
