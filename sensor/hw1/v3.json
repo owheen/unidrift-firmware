@@ -1,10 +1,10 @@
 {
   "version": 3,
-  "build": 6,
+  "build": 7,
   "hardware": 1,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v3.6.zip",
-  "sha256": "020d24fd90640b190c4c8c7176c93ce3811f7024c05661039a44cea40a72616a",
-  "size": 134946,
-  "notes": "fixed small step counting bug",
-  "releasedAt": "2026-12-12T20:27:44Z"
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v3.7.zip",
+  "sha256": "95beab97cbfb794562f6302f08922b22112908c501223e6b94af91831496d0bf",
+  "size": 134930,
+  "notes": "Pairs with one USB receiver instead of the first one found",
+  "releasedAt": "2026-12-13T20:05:14Z"
 }
