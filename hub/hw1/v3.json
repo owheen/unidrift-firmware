@@ -6,5 +6,6 @@
   "sha256": "dcd015838ed334b78d559fdc7cabda49cf915c6fb8fe9e4b73d96207cbda1292",
   "size": 142253,
   "notes": "USB receiver shows as Unidrift USB Receiver on computers",
+  "uf2Url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v3.8.uf2",
   "releasedAt": "2026-12-13T23:19:06Z"
 }

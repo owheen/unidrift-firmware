@@ -6,5 +6,6 @@
   "sha256": "c1112143c7664935018c146915b403968c3c003efb1fd48f7ced1f49b47631d5",
   "size": 134930,
   "notes": "Version kept in step with the USB receiver (no changes)",
+  "uf2Url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v3.8.uf2",
   "releasedAt": "2026-12-13T23:19:45Z"
 }
