@@ -1,11 +1,11 @@
 {
   "version": 3,
-  "build": 8,
+  "build": 10,
   "hardware": 1,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v3.8.zip",
-  "sha256": "dcd015838ed334b78d559fdc7cabda49cf915c6fb8fe9e4b73d96207cbda1292",
-  "size": 142253,
-  "notes": "USB receiver shows as Unidrift USB Receiver on computers",
-  "uf2Url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v3.8.uf2",
-  "releasedAt": "2026-12-13T23:19:06Z"
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v3.10.zip",
+  "sha256": "ad2f2975de7719ba0417e843e52955c8395f240866b623a1847f1eb123392323",
+  "size": 144190,
+  "notes": "Controller settings apply reliably and the receiver stays running when your phone disconnects",
+  "uf2Url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v3.10.uf2",
+  "releasedAt": "2026-12-18T13:53:39Z"
 }
