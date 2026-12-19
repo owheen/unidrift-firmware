@@ -1,11 +1,11 @@
 {
   "version": 3,
-  "build": 10,
+  "build": 11,
   "hardware": 1,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v3.10.zip",
-  "sha256": "49b508b2033ff65ad21011bb341169da02ee4bc4b93e6ec0d2ea49c85d50c851",
-  "size": 137394,
-  "notes": "Settings saves are confirmed, and the sensor no longer sleeps during long workouts",
-  "uf2Url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v3.10.uf2",
-  "releasedAt": "2026-12-18T13:54:22Z"
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v3.11.zip",
+  "sha256": "d945340f43698de916b2fe856812fadddeadf470dc4fa82edd06a26e36e715d4",
+  "size": 137842,
+  "notes": "Battery level is accurate as soon as the sensor wakes",
+  "uf2Url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v3.11.uf2",
+  "releasedAt": "2026-12-19T16:39:29Z"
 }
