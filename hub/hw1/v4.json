@@ -1,0 +1,11 @@
+{
+  "version": 4,
+  "build": 1,
+  "hardware": 1,
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v4.1.zip",
+  "sha256": "7cfb12d908c7e33b9edd4143a3765544e2a6583868c495430282b7ab704b103b",
+  "size": 144262,
+  "notes": "The app shows the machine type, calibration and gaming platform stored on your Unidrift devices",
+  "uf2Url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/hub/hw1/hub_nrf_hw1_v4.1.uf2",
+  "releasedAt": "2026-12-20T23:40:55Z"
+}
