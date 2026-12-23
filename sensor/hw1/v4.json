@@ -1,11 +1,11 @@
 {
   "version": 4,
-  "build": 1,
+  "build": 2,
   "hardware": 1,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v4.1.zip",
-  "sha256": "ce64bf049300426581a05951c34fadabc1c27ebd9e722089eef8f1e212aa098a",
-  "size": 136850,
-  "notes": "Machine type and calibration settings can be read by the USB receiver, so the app shows what your devices hold",
-  "uf2Url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v4.1.uf2",
-  "releasedAt": "2026-12-20T23:41:34Z"
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v4.2.zip",
+  "sha256": "35bf306241addf085a63210df3f1382774d628d38815d9e05a055ef358905a57",
+  "size": 136722,
+  "notes": "Battery level is read correctly and reaches 100% when fully charged",
+  "uf2Url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v4.2.uf2",
+  "releasedAt": "2026-12-23T12:13:54Z"
 }
