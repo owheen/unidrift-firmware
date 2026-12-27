@@ -1,11 +1,11 @@
 {
   "version": 4,
-  "build": 7,
+  "build": 8,
   "hardware": 1,
-  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v4.7.zip",
-  "sha256": "9e2341a65d72aee84ae02d03b1e957ca75812447654960d13d433ed464f11db5",
-  "size": 139522,
-  "notes": "Protects the battery from running flat, updates the battery level while charging, and lasts longer on standby",
-  "uf2Url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v4.7.uf2",
-  "releasedAt": "2026-12-24T18:33:39Z"
+  "url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v4.8.zip",
+  "sha256": "abaa34f77ed5b329940e4f4e2e176a13d961f6999840ba587f3a7c2992297960",
+  "size": 139521,
+  "notes": "Smoother switching between walking and sprinting on ellipticals and bikes, and steadier motion on steppers",
+  "uf2Url": "https://raw.githubusercontent.com/owheen/unidrift-firmware/main/sensor/hw1/motion_sensor_hw1_v4.8.uf2",
+  "releasedAt": "2026-12-27T02:50:01Z"
 }
